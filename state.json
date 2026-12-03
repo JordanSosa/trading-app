@@ -1,49 +1,57 @@
 {
   "created_at": "2026-11-06T00:47:35Z",
   "engine": {
-    "avg_cost": 69465.08736334991,
-    "bars_processed": 640,
-    "cash": 10991.390112505811,
+    "avg_cost": 56790.839485445,
+    "bars_processed": 666,
+    "cash": 15795.95656459679,
     "cooldown_until_ms": null,
     "end_ms": 1796515200000,
     "ended": false,
-    "fees_paid": 11.048737848914456,
-    "funding_paid": -7.8986128693253175,
+    "fees_paid": 13.452192086267456,
+    "funding_paid": -7.960044491655284,
     "halt_until_ms": null,
-    "hwm": 10991.390112505811,
-    "in_market_bars": 352,
+    "hwm": 11444.624082563481,
+    "in_market_bars": 364,
     "initial_equity": 10000.0,
-    "last_close_ms": 1796223600000,
-    "last_equity": 10991.390112505811,
-    "last_open_ms": 1796227200000,
-    "last_price": 59707.26,
-    "last_target": 0.0,
-    "max_drawdown": 0.10489620973736702,
+    "last_close_ms": 1796317200000,
+    "last_equity": 11328.15696259679,
+    "last_open_ms": 1796320800000,
+    "last_price": 52810.87,
+    "last_target": -0.43747139443314065,
+    "max_drawdown": 0.1063186995896177,
     "peak_equity": 12279.458798047119,
     "pending": null,
-    "qty": 0.0,
+    "qty": -0.08460000000000001,
     "realized_pnl": 983.4914996364763,
     "rearm_required": false,
     "rearm_side": 1,
     "start_ms": 1793923200000,
     "stop_price": null,
     "stopped": false,
-    "trade_count": 6,
-    "trip": null
+    "trade_count": 7,
+    "trip": {
+      "basis": 4804.505020468648,
+      "cost": 4809.311928943353,
+      "entry_ms": 1796277600000,
+      "entry_price": 56819.249110000004,
+      "equity_before": 10991.390112505811,
+      "pnl": 0.0,
+      "side": "short"
+    }
   },
   "health": {
     "consecutive_failures": 0,
     "last_error": null,
-    "last_live_price": 59723.19,
-    "last_live_price_at": "2026-12-02T16:43:24Z",
+    "last_live_price": 51911.84,
+    "last_live_price_at": "2026-12-03T18:31:10Z",
     "last_provider": "binance_vision",
-    "last_success_at": "2026-12-02T16:43:24Z",
-    "last_tick_at": "2026-12-02T16:43:24Z",
-    "ticks": 91
+    "last_success_at": "2026-12-03T18:31:10Z",
+    "last_tick_at": "2026-12-03T18:31:10Z",
+    "ticks": 92
   },
   "notify": {
-    "last_daily_summary": "2026-12-02",
-    "last_daily_summary_at": "2026-12-02T16:43:24Z"
+    "last_daily_summary": "2026-12-03",
+    "last_daily_summary_at": "2026-12-03T18:31:10Z"
   },
   "run": {
     "completed_at": null,
@@ -74,5 +82,5 @@
     "version": "0.1.0"
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T16:43:24Z"
+  "updated_at": "2026-12-03T18:31:10Z"
 }
