@@ -1,19 +1,19 @@
 # BTC/USDT paper trading - RUNNING
 
-> **Paper money only. No real orders are placed.** Updated 2026-12-03T18:31:10Z - data source `binance_vision` - run `run-20261106T0047Z`
+> **Paper money only. No real orders are placed.** Updated 2026-12-04T09:49:05Z - data source `binance_vision` - run `run-20261106T0047Z`
 
 | Metric | Value |
 |---|---|
-| Equity | **11,404.21 USDT** (+14.04%) |
-| P&L | 1,404.21 USDT (realised 983.49, unrealised 412.76) |
-| Buy & hold since start | -32.00% (strategy vs B&H: +46.04%) |
-| BTC price | 51,911.84 (start 76,340.00) |
-| Position | short 0.08460 BTC = 4,391.74 USDT (-38.5% exposure, hybrid) |
-| Cash | 15,795.96 USDT |
-| Max drawdown | 10.63% (current 7.13%) |
-| Fees paid | 13.45 USDT - funding paid -7.96 USDT (negative = received) |
+| Equity | **11,506.38 USDT** (+15.06%) |
+| P&L | 1,506.38 USDT (realised 983.49, unrealised 514.49) |
+| Buy & hold since start | -33.57% (strategy vs B&H: +48.64%) |
+| BTC price | 50,709.41 (start 76,340.00) |
+| Position | short 0.08460 BTC = 4,290.02 USDT (-37.3% exposure, hybrid) |
+| Cash | 15,796.39 USDT |
+| Max drawdown | 10.63% (current 6.30%) |
+| Fees paid | 13.45 USDT - funding paid -8.40 USDT (negative = received) |
 | Trades / round trips | 7 / 1 (win rate 100%) |
-| Run window | 2026-11-06T00:47:35Z -> 2026-12-06T00:00:00Z (day 27.7 of 30) |
+| Run window | 2026-11-06T00:47:35Z -> 2026-12-06T00:00:00Z (day 28.4 of 30) |
 | Strategy | `lss_breakdown_vol(entry_n=240, exit_n=48, regime_n=3000, floor=0.35, short_risk=0.004)` |
 
 ![equity curve](equity.svg)
@@ -38,9 +38,9 @@
 
 ## Health
 
-- Last tick: 2026-12-03T18:31:10Z (ticks run: 92)
-- Last successful tick: 2026-12-03T18:31:10Z
-- Last closed bar processed: 2026-12-03T18:00:00Z
+- Last tick: 2026-12-04T09:49:05Z (ticks run: 93)
+- Last successful tick: 2026-12-04T09:49:05Z
+- Last closed bar processed: 2026-12-04T09:00:00Z
 - Consecutive failures: 0
 
 Ledgers: [trades.csv](trades.csv) - [trips.csv](trips.csv) - [equity.csv](equity.csv) - [events.jsonl](events.jsonl) - [state.json](state.json)
