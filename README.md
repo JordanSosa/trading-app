@@ -1,19 +1,19 @@
 # BTC/USDT paper trading - RUNNING
 
-> **Paper money only. No real orders are placed.** Updated 2026-12-04T18:28:49Z - data source `binance_vision` - run `run-20261106T0047Z`
+> **Paper money only. No real orders are placed.** Updated 2026-12-05T01:17:26Z - data source `binance_vision` - run `run-20261106T0047Z`
 
 | Metric | Value |
 |---|---|
-| Equity | **11,586.69 USDT** (+15.87%) |
-| P&L | 1,586.69 USDT (realised 983.49, unrealised 594.48) |
-| Buy & hold since start | -34.81% (strategy vs B&H: +50.68%) |
-| BTC price | 49,763.90 (start 76,340.00) |
-| Position | short 0.08460 BTC = 4,210.03 USDT (-36.3% exposure, hybrid) |
-| Cash | 15,796.72 USDT |
-| Max drawdown | 10.63% (current 5.64%) |
-| Fees paid | 13.45 USDT - funding paid -8.72 USDT (negative = received) |
-| Trades / round trips | 7 / 1 (win rate 100%) |
-| Run window | 2026-11-06T00:47:35Z -> 2026-12-06T00:00:00Z (day 28.7 of 30) |
+| Equity | **11,726.14 USDT** (+17.26%) |
+| P&L | 1,726.14 USDT (realised 1,717.42, unrealised 0.00) |
+| Buy & hold since start | -41.74% (strategy vs B&H: +59.01%) |
+| BTC price | 44,472.85 (start 76,340.00) |
+| Position | flat 0.00000 BTC = 0.00 USDT (0.0% exposure, hybrid) |
+| Cash | 11,726.14 USDT |
+| Max drawdown | 10.63% (current 4.51%) |
+| Fees paid | 15.49 USDT - funding paid -8.72 USDT (negative = received) |
+| Trades / round trips | 8 / 2 (win rate 100%) |
+| Run window | 2026-11-06T00:47:35Z -> 2026-12-06T00:00:00Z (day 29.0 of 30) |
 | Strategy | `lss_breakdown_vol(entry_n=240, exit_n=48, regime_n=3000, floor=0.35, short_risk=0.004)` |
 
 ![equity curve](equity.svg)
@@ -22,6 +22,7 @@
 
 | Time (UTC) | Side | Qty BTC | Fill price | Notional | Fee | Realised P&L | Reason |
 |---|---|---:|---:|---:|---:|---:|---|
+| 2026-12-04T22:00:00Z | buy | 0.08460 | 48,091.53 | 4,068.54 | 2.03 | 733.93 | signal |
 | 2026-12-03T06:00:00Z | sell | 0.08460 | 56,819.25 | 4,806.91 | 2.40 | 0.00 | signal |
 | 2026-11-23T14:00:00Z | buy | 0.14494 | 63,860.10 | 9,255.88 | 4.63 | 807.76 | circuit breaker |
 | 2026-11-22T10:00:00Z | buy | 0.02119 | 61,141.32 | 1,295.58 | 0.65 | 175.73 | signal |
@@ -38,9 +39,9 @@
 
 ## Health
 
-- Last tick: 2026-12-04T18:28:49Z (ticks run: 94)
-- Last successful tick: 2026-12-04T18:28:49Z
-- Last closed bar processed: 2026-12-04T18:00:00Z
+- Last tick: 2026-12-05T01:17:26Z (ticks run: 95)
+- Last successful tick: 2026-12-05T01:17:26Z
+- Last closed bar processed: 2026-12-05T01:00:00Z
 - Consecutive failures: 0
 
 Ledgers: [trades.csv](trades.csv) - [trips.csv](trips.csv) - [equity.csv](equity.csv) - [events.jsonl](events.jsonl) - [state.json](state.json)
