@@ -1,19 +1,19 @@
 # BTC/USDT paper trading - RUNNING
 
-> **Paper money only. No real orders are placed.** Updated 2026-12-05T01:17:26Z - data source `binance_vision` - run `run-20261106T0047Z`
+> **Paper money only. No real orders are placed.** Updated 2026-12-05T09:15:30Z - data source `binance_vision` - run `run-20261106T0047Z`
 
 | Metric | Value |
 |---|---|
 | Equity | **11,726.14 USDT** (+17.26%) |
 | P&L | 1,726.14 USDT (realised 1,717.42, unrealised 0.00) |
-| Buy & hold since start | -41.74% (strategy vs B&H: +59.01%) |
-| BTC price | 44,472.85 (start 76,340.00) |
+| Buy & hold since start | -41.04% (strategy vs B&H: +58.30%) |
+| BTC price | 45,013.47 (start 76,340.00) |
 | Position | flat 0.00000 BTC = 0.00 USDT (0.0% exposure, hybrid) |
 | Cash | 11,726.14 USDT |
 | Max drawdown | 10.63% (current 4.51%) |
 | Fees paid | 15.49 USDT - funding paid -8.72 USDT (negative = received) |
 | Trades / round trips | 8 / 2 (win rate 100%) |
-| Run window | 2026-11-06T00:47:35Z -> 2026-12-06T00:00:00Z (day 29.0 of 30) |
+| Run window | 2026-11-06T00:47:35Z -> 2026-12-06T00:00:00Z (day 29.4 of 30) |
 | Strategy | `lss_breakdown_vol(entry_n=240, exit_n=48, regime_n=3000, floor=0.35, short_risk=0.004)` |
 
 ![equity curve](equity.svg)
@@ -39,9 +39,9 @@
 
 ## Health
 
-- Last tick: 2026-12-05T01:17:26Z (ticks run: 95)
-- Last successful tick: 2026-12-05T01:17:26Z
-- Last closed bar processed: 2026-12-05T01:00:00Z
+- Last tick: 2026-12-05T09:15:30Z (ticks run: 96)
+- Last successful tick: 2026-12-05T09:15:30Z
+- Last closed bar processed: 2026-12-05T09:00:00Z
 - Consecutive failures: 0
 
 Ledgers: [trades.csv](trades.csv) - [trips.csv](trips.csv) - [equity.csv](equity.csv) - [events.jsonl](events.jsonl) - [state.json](state.json)
