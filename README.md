@@ -1,19 +1,19 @@
-# BTC/USDT paper trading - RUNNING
+# BTC/USDT paper trading - COMPLETED
 
-> **Paper money only. No real orders are placed.** Updated 2026-12-05T18:10:21Z - data source `binance_vision` - run `run-20261106T0047Z`
+> **Paper money only. No real orders are placed.** Updated 2026-12-06T00:14:27Z - data source `binance_vision` - run `run-20261106T0047Z`
 
 | Metric | Value |
 |---|---|
 | Equity | **11,726.14 USDT** (+17.26%) |
 | P&L | 1,726.14 USDT (realised 1,717.42, unrealised 0.00) |
-| Buy & hold since start | -41.78% (strategy vs B&H: +59.04%) |
-| BTC price | 44,448.00 (start 76,340.00) |
+| Buy & hold since start | -43.57% (strategy vs B&H: +60.83%) |
+| BTC price | 43,078.71 (start 76,340.00) |
 | Position | flat 0.00000 BTC = 0.00 USDT (0.0% exposure, hybrid) |
 | Cash | 11,726.14 USDT |
 | Max drawdown | 10.63% (current 4.51%) |
 | Fees paid | 15.49 USDT - funding paid -8.72 USDT (negative = received) |
 | Trades / round trips | 8 / 2 (win rate 100%) |
-| Run window | 2026-11-06T00:47:35Z -> 2026-12-06T00:00:00Z (day 29.7 of 30) |
+| Run window | 2026-11-06T00:47:35Z -> 2026-12-06T00:00:00Z (day 30.0 of 30) |
 | Strategy | `lss_breakdown_vol(entry_n=240, exit_n=48, regime_n=3000, floor=0.35, short_risk=0.004)` |
 
 ![equity curve](equity.svg)
@@ -33,15 +33,17 @@
 
 ## Events
 
+- `2026-12-06T00:14:27Z` **end** - run completed: final equity 11,726.14 USDT (+17.26%)
+- `2026-12-06T00:00:00Z` **end** - campaign duration reached
 - `2026-11-25T14:00:00Z` **info** - circuit breaker released; trading resumed
 - `2026-11-23T14:00:00Z` **alert** - circuit breaker: drawdown 10.4% from high-water mark; flat for 48h
 - `2026-11-06T00:47:35Z` **info** - paper run started: lss_breakdown_vol(entry_n=240, exit_n=48, regime_n=3000, floor=0.35, short_risk=0.004), 10,000.00 USDT, 30 days, data via binance_vision
 
 ## Health
 
-- Last tick: 2026-12-05T18:10:21Z (ticks run: 97)
-- Last successful tick: 2026-12-05T18:10:21Z
-- Last closed bar processed: 2026-12-05T18:00:00Z
+- Last tick: 2026-12-06T00:14:27Z (ticks run: 98)
+- Last successful tick: 2026-12-06T00:14:27Z
+- Last closed bar processed: 2026-12-06T00:00:00Z
 - Consecutive failures: 0
 
 Ledgers: [trades.csv](trades.csv) - [trips.csv](trips.csv) - [equity.csv](equity.csv) - [events.jsonl](events.jsonl) - [state.json](state.json)
